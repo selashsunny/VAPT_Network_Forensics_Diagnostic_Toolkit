@@ -144,4 +144,7 @@ powershell -c "iwr https://raw.githubusercontent.com/selashsunny/VAPT_Network_Fo
 
 ## 📄 License
 
-Add a license of your choice (e.g. MIT) — none is currently specified in this repo.
+Released under the MIT License. Use at your own risk.
+
+---
+<div align="center">⭐ If this helped you, please star the repo and share it!</div>
