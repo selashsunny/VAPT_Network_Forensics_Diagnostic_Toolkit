@@ -1,0 +1,162 @@
+Basic Terminal Commands
+
+pwd              # Show current directory
+ls               # List files
+ls -la           # Detailed hidden files
+cd folder        # Change directory
+mkdir test       # Create folder
+rm file.txt      # Delete file
+rm -rf folder    # Delete folder recursively
+cp a.txt b.txt   # Copy file
+mv a.txt b.txt   # Move/rename file
+clear            # Clear terminal
+history          # Command history
+man ls           # Manual/help
+
+User & Permission Commands
+
+whoami
+id
+sudo su
+passwd
+adduser test
+deluser test
+groups
+chmod 755 file.sh
+chown user:user file
+
+Network Commands
+
+ip a                     # Show IP
+ip route                 # Routing table
+ping google.com
+traceroute google.com
+netstat -tulnp
+ss -tulnp
+arp -a
+hostname -I
+nmcli dev wifi list
+
+Wi-Fi Commands
+
+airmon-ng
+airmon-ng start wlan0
+airodump-ng wlan0mon
+iwconfig
+rfkill list
+rfkill unblock wifi
+Package Management
+sudo apt update
+sudo apt upgrade
+sudo apt install nmap
+sudo apt remove package
+dpkg -l
+
+File Searching
+
+find / -name test.txt
+locate passwd
+grep "root" file.txt
+which nmap
+whereis python
+
+Process Management
+
+ps aux
+top
+htop
+kill PID
+kill -9 PID
+jobs
+bg
+fg
+
+Disk & Memory
+
+df -h
+du -sh folder
+free -h
+lsblk
+mount
+
+Compression
+
+zip test.zip file.txt
+unzip test.zip
+tar -cvf file.tar folder
+tar -xvf file.tar
+Service Management
+systemctl status apache2
+systemctl start apache2
+systemctl stop apache2
+service ssh start
+
+SSH Commands
+
+ssh user@ip
+scp file.txt user@ip:/home/
+ssh-keygen
+Web Testing Commands
+curl http://example.com
+wget http://example.com/file.zip
+nikto -h http://target
+whatweb target.com
+
+Enumeration Commands
+
+nmap -sV target
+nmap -A target
+enum4linux ip
+snmpwalk -v2c -c public ip
+
+Packet Capture
+
+tcpdump -i eth0
+wireshark
+tshark
+
+Password & Hash Tools
+
+john hashes.txt
+hashcat -m 0 hash.txt wordlist.txt
+hydra -l admin -P rockyou.txt ssh://ip
+
+Exploitation Frameworks
+
+msfconsole
+searchsploit apache
+sqlmap -u "http://site/item?id=1"
+
+Reverse Shell Listener
+
+nc -lvnp 4444
+System Information
+uname -a
+cat /etc/os-release
+lscpu
+neofetch
+Log Files
+journalctl
+dmesg
+tail -f /var/log/syslog
+Python & Scripting
+python3 script.py
+pip install requests
+bash script.sh
+chmod +x script.sh
+
+Useful Kali Tools
+
+Nmap
+Wireshark
+Metasploit Framework
+Burp Suite
+Aircrack-ng
+John the Ripper
+Hashcat
+SQLMap
+Hydra
+Help Commands
+tool --help
+man toolname
+apropos network
