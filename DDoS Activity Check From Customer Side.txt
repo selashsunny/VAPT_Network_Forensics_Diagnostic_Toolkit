@@ -1,0 +1,77 @@
+1) Router (CPE) health – most important
+
+This is the #1 root cause in ISP networks
+
+Is the router using default username/password? → must change
+Firmware updated? → outdated firmware = easy target
+Remote access enabled (WAN management, TR-069, UPnP)? → disable if not needed
+Unknown DNS settings configured? → could indicate compromise
+
+👉 If anything looks suspicious → factory reset + reconfigure
+
+2) Connected devices inside network
+
+Ask the customer:
+
+How many devices are connected? (phones, TVs, CCTV, IoT)
+Any unknown devices in WiFi list?
+Any device behaving oddly:
+overheating router
+slow network
+data usage spike
+
+👉 Common culprits:
+
+CCTV cameras
+Cheap IoT devices
+Windows PCs without antivirus
+3) Traffic usage pattern
+
+Check with customer or from ISP side:
+
+Sudden high data usage?
+Upload traffic unusually high? (very important)
+Activity even when user is idle?
+
+👉 High upload traffic = strong botnet indicator
+
+4) Malware / infection check
+
+On customer devices:
+
+Run antivirus scan (PC/laptop)
+Check for:
+unknown apps
+background processes using internet
+5) WiFi security
+Weak password? → neighbors could misuse
+Open WiFi? → must secure with WPA2/WPA3
+Too many users connected?
+6) PPPoE / account misuse
+Is the user sharing credentials?
+Same account used in multiple locations?
+
+👉 If yes → can look like DDoS or abuse
+
+7) Port forwarding / exposed services
+Any ports open on router? (e.g., CCTV, remote desktop)
+Exposed services = easy botnet entry point
+8) Quick fix checklist (what you tell customer)
+
+Ask them to do this immediately:
+
+Reset router to factory settings
+Change WiFi + admin passwords
+Update firmware
+Disconnect unnecessary devices
+Scan all computers for malware
+What confirms root cause
+
+You can confidently say it’s customer-side if:
+
+Traffic stops after blocking user ✔
+Same issue repeats when unblocked ✔
+High upload / PPS seen from their session ✔
+Simple conclusion
+
+In 90% of cases: Compromised router or device inside customer network

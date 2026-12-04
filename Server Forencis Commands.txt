@@ -1,0 +1,64 @@
+🔍 Binary Verification
+which httpd
+ls -l /usr/sbin/httpd
+md5sum /usr/sbin/httpd
+rpm -V httpd 2>/dev/null || dpkg -V apache2 2>/dev/null
+🔍 Process Inspection
+ps -fp 2119843
+cat /proc/2119843/cmdline | tr '\0' ' '
+ls -l /proc/2119843/exe
+pstree -ap | grep httpd
+ps aux --sort=-%cpu | head
+top
+htop
+🌐 Network & Connections
+netstat -antp | grep httpd
+ss -antp | grep httpd
+netstat -tulnp
+ss -tulnp
+lsof -i
+⏰ Cron & Persistence
+crontab -l
+crontab -u root -l
+ls -lah /var/spool/cron/
+cat /etc/crontab
+ls -lah /etc/cron.*
+ls -la /etc/cron*
+📁 Suspicious Files & Directories
+find /tmp /var/tmp /dev/shm -type f -executable -ls
+find / -name "*kthreaddd*" 2>/dev/null
+find / -name "*httpd*" -type f -mtime -2 2>/dev/null
+find / -type d -name ".configrc7" 2>/dev/null
+find / -type f -name "*configrc7*" 2>/dev/null
+find / -mtime -2 2>/dev/null
+ls -la /root/
+⚙️ Systemd & Startup Persistence
+systemctl list-unit-files | grep enabled
+systemctl | grep httpd
+systemctl list-units --type=service
+ls -lah /etc/systemd/system/
+👤 User & Access Checks
+id arun
+last -u arun
+last -a
+who
+grep arun /etc/passwd
+🔐 SSH & Keys
+cat /home/arun/.ssh/authorized_keys
+cat /root/.ssh/authorized_keys
+ls -la /root/.ssh/
+cat /etc/ssh/sshd_config | grep -E "PermitRootLogin|PasswordAuthentication"
+cat /var/log/auth.log | grep "Accepted"
+cat /var/log/auth.log | grep "Failed password"
+📜 Logs
+tail -n 100 /var/log/messages
+tail -n 100 /var/log/secure
+tail -n 100 /var/log/auth.log
+🧩 Memory / Injection Checks
+lsof -p 2119843
+cat /proc/2119843/maps
+📦 Packages & Binaries
+dpkg -l
+which xmrig
+⚡ One-Line Persistence Scanner
+grep -rE "wget|curl|bash|sh|nc|python" /etc /var/spool/cron /root /home 2>/d
