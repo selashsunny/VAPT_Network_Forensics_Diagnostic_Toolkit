@@ -102,6 +102,7 @@ print_banner() {
   printf "  %s%s%s\n" "$B$C2" " █ █  █▀▀▀█ █▀▀▀    █       █   █   █ █   █ █     █▀▀▄    █     █" "$R"
   printf "  %s%s%s\n" "$B$C3" "  ▀   ▀   ▀ ▀       ▀       ▀   ▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀ ▀   ▀ ▀▀▀▀▀   ▀" "$R"
   printf "  %sOne menu for every tool here — Windows · Linux · macOS%s\n\n" "$DIM" "$R"
+  printf "  %sThis Tool Is Made By Selash Sunny%s\n\n" "$DIM" "$R"
 }
 
 # ---------- OS detection -----------------------------------------------------
