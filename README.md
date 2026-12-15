@@ -248,6 +248,7 @@ Released under the MIT License. Use at your own risk.
 
 ---
 <div align="center">⭐ If this helped you, please star the repo and share it!</div>
+
 ---
 ### ☕ Support
 <a href="https://www.buymeacoffee.com/selashsunny" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
